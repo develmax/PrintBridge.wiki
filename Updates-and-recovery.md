@@ -2,7 +2,9 @@
 
 Use the same installer format for upgrades. The ZIP contains the EXE installer. Verify downloads with the [release signature instructions](https://github.com/develmax/PrintBridge/blob/main/docs/release-signing.md).
 
-Automatic updates are enabled by default for profiles without a saved preference. PrintBridge checks shortly after startup and about every 12 hours while running. Use **Settings → Check for updates now** for an immediate check. Updates wait for printing to finish and verify the signed release before starting setup.
+Automatic updates are enabled by default for profiles without a saved preference. PrintBridge checks shortly after startup and about every 12 hours while running. Use **Settings → Updates and logs → Check for updates now** for an immediate check. Updates wait for printing to finish and verify the signed release before starting setup.
+
+![Updates and logs settings with the automatic update option and manual update check](https://raw.githubusercontent.com/wiki/develmax/PrintBridge/images/settings-updates.png)
 
 ## Restore the Windows queue
 
